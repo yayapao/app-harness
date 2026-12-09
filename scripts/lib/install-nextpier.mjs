@@ -14,7 +14,7 @@ import {
 import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
-import { validateInstallation } from '../../profiles/nextpier/doctor.mjs';
+import { validateInstallation } from './doctor-nextpier.mjs';
 
 const run = promisify(execFile);
 const scripts = {
@@ -36,7 +36,7 @@ const mappings = [
     'types/harness.ts',
     '.env.harness.example',
   ].map((entry) => [`templates/next/${entry}`, entry]),
-  ['profiles/nextpier/doctor.mjs', 'harness/doctor.mjs'],
+  ['scripts/lib/doctor-nextpier.mjs', 'harness/doctor.mjs'],
 ];
 
 async function exists(file) {
