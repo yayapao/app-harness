@@ -44,6 +44,7 @@ test('preparing a kit exports complete references, hashes and a handoff without 
   }
   for (const expected of [
     'source/harness/core/gateway.ts',
+    'source/scripts/lib/doctor-nextpier.mjs',
     'source/templates/next/components/harness/dialog.tsx',
     'source/templates/next/app/settings/harness/page.tsx',
     'source/templates/next/components/ui/halo-tabs.tsx',

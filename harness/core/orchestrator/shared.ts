@@ -20,7 +20,7 @@ export function buildModelToolDefinitions(
     return {
       name: tool.name,
       description: (override?.description || tool.description) + (tool.cacheTtlMs ? ' [cached]' : ''),
-      parameters: {
+      parameters: !override ? tool.parameters : {
         ...tool.parameters,
         properties: Object.fromEntries(Object.entries(tool.parameters.properties).map(([key, property]) => [
           key, { ...property, description: override?.parameterDescriptions?.[key] || property.description },

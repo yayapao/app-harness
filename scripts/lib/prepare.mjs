@@ -18,7 +18,7 @@ const documentation = 'https://github.com/yayapao/aiwiki/tree/main/app-harness';
 export const harnessSourceEntries = [
   'harness',
   'templates/next',
-  'profiles',
+  'scripts/lib/doctor-nextpier.mjs',
   '.agents/skills/harness-integrator',
   'README.md',
   'package.json',

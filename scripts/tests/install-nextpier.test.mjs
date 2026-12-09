@@ -5,7 +5,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { validateInstallation } from '../../profiles/nextpier/doctor.mjs';
+import { validateInstallation } from '../lib/doctor-nextpier.mjs';
 import { installNextPier as upgradeHarness } from '../lib/install-nextpier.mjs';
 import { access } from 'node:fs/promises';
 async function exists(file) {
@@ -25,7 +25,7 @@ async function sourceFixture(t) {
     path.join(os.tmpdir(), 'app-harness-source-test-')
   );
   t.after(() => rm(root, { recursive: true, force: true }));
-  for (const entry of ['harness', 'templates', 'profiles', 'package.json'])
+  for (const entry of ['harness', 'templates', 'scripts', 'package.json'])
     await cp(path.join(repository, entry), path.join(root, entry), {
       recursive: true,
     });

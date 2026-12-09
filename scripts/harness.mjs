@@ -7,7 +7,7 @@ import { discoverHarnessProject } from './lib/harness-discovery.mjs';
 import { prepareHarnessIntegration } from './lib/prepare.mjs';
 import { integrationPrompt } from './lib/prompt.mjs';
 import { installNextPier } from './lib/install-nextpier.mjs';
-import { doctorHarness } from '../profiles/nextpier/doctor.mjs';
+import { doctorHarness } from './lib/doctor-nextpier.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const { values, positionals } = parseArgs({
